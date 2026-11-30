@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# grub_bulk_price_updater
-=======
 # Grub Bulk Price Updater
 
 A PySide6 desktop tool for bulk-updating Grubtech menu prices:
@@ -188,14 +185,14 @@ audience, issued-at / expires-at, a live valid/expired indicator, and the
 full raw claims as JSON — pure inspection, useful for confirming a token is
 valid before trying a push.
 
-## Account ID vs Partner ID
+## Email vs Partner ID
 
 These are two different identifiers and neither can be derived from the
 other:
 
-- **Account ID / email** is used only for token capture/validation — it's
+- **Email** is used only for token capture/validation — it's
   part of the Cognito localStorage key the browser automation looks for, and
   it's checked against the token's `email` claim.
 - **Partner ID** is `menu.partnerId` from the menu JSON itself, and it's only
   used in the GET URL.
->>>>>>> 68592ab (first commit)
+
